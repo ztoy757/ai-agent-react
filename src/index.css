@@ -1,0 +1,33 @@
+:root {
+  --bg-dark: #0f0f12;
+  --bg-card: #18181d;
+  --bg-input: #222228;
+  --border: #2d2d35;
+  --text: #e8e8ed;
+  --text-muted: #8888a0;
+  --accent: #6366f1;
+  --accent-hover: #818cf8;
+  --user-msg: #312e81;
+  --assistant-msg: #1e1e24;
+  --error: #ef4444;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg-dark);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
