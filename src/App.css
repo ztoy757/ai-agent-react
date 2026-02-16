@@ -1,3 +1,4 @@
+/* チャット画面レイアウト: 左サイドバー + 右メイン（メッセージ・フォーム） */
 .app {
   display: flex;
   min-height: 100vh;
@@ -171,6 +172,58 @@
 .message-content.typing {
   color: var(--text-muted);
   font-style: italic;
+}
+
+/* 使用したツールの表示（Copilot/Cursor 風） */
+.tool-steps {
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.tool-steps-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.4rem;
+}
+
+.tool-step {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.tool-step-summary {
+  cursor: pointer;
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tool-step-name {
+  font-weight: 600;
+}
+
+.tool-step-args {
+  color: var(--text-muted);
+  font-weight: normal;
+}
+
+.tool-step-result {
+  margin: 0.35rem 0 0 0;
+  padding: 0.5rem;
+  background: var(--bg-input);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 12rem;
+  overflow-y: auto;
 }
 
 .error-banner {
